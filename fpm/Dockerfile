@@ -14,6 +14,8 @@ RUN apk update \
     libtool \
     pcre-dev \
     imagemagick \
+    imagemagick-jpeg \
+    imagemagick-webp \
     imagemagick-dev \
     bzip2 \
     bzip2-dev \
